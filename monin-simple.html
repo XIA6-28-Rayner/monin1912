@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MONIN Syrups</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background-color: #faf5ef;
+      color: #5c3d1e;
+    }
+
+    .navbar { background-color: #5c3d1e; }
+    .navbar-brand, .nav-link { color: white !important; }
+    .nav-link:hover { color: #f0d9b5 !important; }
+
+    .hero {
+      background-image: url('https://monin1912.com/cdn/shop/files/hero.jpg?v=1758008334&width=1920');
+      background-size: cover;
+      background-position: center;
+      height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+    .hero h1 { font-size: 60px; text-shadow: 2px 2px 8px black; }
+    .hero p  { font-size: 18px; text-shadow: 1px 1px 4px black; }
+
+    .section-bg { background-color: #fff3e6; }
+
+    .card { border: 1px solid #ddd; }
+    .card-title { color: #5c3d1e; }
+
+    .about-banner {
+      background-color: #5c3d1e;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    footer {
+      background-color: #3b2510;
+      color: #ccc;
+      padding: 25px;
+      font-size: 13px;
+    }
+    footer a { color: #ccc; text-decoration: none; margin: 0 8px; }
+    footer a:hover { color: white; }
+
+    .progress { height: 18px; }
+    .btn-monin { background-color: #5c3d1e; color: white; border: none; }
+    .btn-monin:hover { background-color: #3b2510; color: white; }
+    .btn-outline-monin { border: 1px solid #5c3d1e; color: #5c3d1e; }
+    .btn-outline-monin:hover { background-color: #5c3d1e; color: white; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">🍹 MONIN</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon" style="filter:invert(1);"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <h1>Since 1912</h1>
+      <p>Making the world's finest flavour syrups for over 100 years</p>
+      <a href="#products" class="btn btn-light me-2">See Our Products</a>
+      <a href="#contact" class="btn btn-outline-light">Contact Us</a>
+    </div>
+  </div>
+
+  <!-- ALERT BANNER -->
+  <div class="container mt-3">
+    <div class="alert alert-warning alert-dismissible fade show" role="alert">
+      🎉 <strong>New for 2026!</strong> Check out our latest Pistachio and Earl Grey syrups — limited stocks available!
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+  </div>
+
+  <!-- PRODUCT CARDS -->
+  <div class="container my-5" id="products">
+    <h2 class="text-center mb-1">Our New Products</h2>
+    <p class="text-center text-muted mb-4">Check out what's new for 2026!</p>
+    <div class="row g-4">
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://monin1912.com/cdn/shop/files/Le-Sirop-de-MONIN-Pistachio-MONIN-1912-70250646864197.png?crop=center&height=900&v=1770642449&width=400" class="card-img-top p-3" style="height:180px;object-fit:contain;" alt="Pistachio" />
+          <div class="card-body">
+            <span class="badge mb-2" style="background-color:#5c3d1e;">New</span>
+            <h5 class="card-title">Pistachio Syrup</h5>
+            <p class="card-text" style="font-size:14px;color:#777;">Smooth, nutty and creamy. Great for coffee drinks!</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="#" class="btn btn-monin btn-sm w-100">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://monin1912.com/cdn/shop/files/Le-Sirop-de-MONIN-Earl-Grey-MONIN-1912-70111069929797.png?crop=center&height=900&v=1770642478&width=400" class="card-img-top p-3" style="height:180px;object-fit:contain;" alt="Earl Grey" />
+          <div class="card-body">
+            <span class="badge mb-2" style="background-color:#5c3d1e;">New</span>
+            <h5 class="card-title">Earl Grey Syrup</h5>
+            <p class="card-text" style="font-size:14px;color:#777;">Floral and citrusy. Perfect for a fancy tea latte.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="#" class="btn btn-monin btn-sm w-100">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://monin1912.com/cdn/shop/files/Le-Fruit-de-MONIN-Green-Melon-MONIN-1912-67341833044293.png?crop=center&height=900&v=1770649559&width=400" class="card-img-top p-3" style="height:180px;object-fit:contain;" alt="Green Melon" />
+          <div class="card-body">
+            <span class="badge bg-success mb-2">Popular</span>
+            <h5 class="card-title">Green Melon</h5>
+            <p class="card-text" style="font-size:14px;color:#777;">Fresh and summery. Makes amazing smoothies!</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="#" class="btn btn-monin btn-sm w-100">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="https://monin1912.com/cdn/shop/files/LeFrappedeMONINCreamFrappePackshot_1_ba34868f-5f46-48b6-bb05-873c80bb1075.png?crop=center&height=900&v=1770799839&width=400" class="card-img-top p-3" style="height:180px;object-fit:contain;" alt="Cream Frappe" />
+          <div class="card-body">
+            <span class="badge bg-warning text-dark mb-2">Staff Pick 😍</span>
+            <h5 class="card-title">Cream Frappé</h5>
+            <p class="card-text" style="font-size:14px;color:#777;">So creamy and smooth. My personal favorite!</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="#" class="btn btn-monin btn-sm w-100">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FLAVOUR POPULARITY - PROGRESS BARS -->
+  <div class="section-bg py-5">
+    <div class="container">
+      <h2 class="text-center mb-1">Most Popular Flavours</h2>
+      <p class="text-center text-muted mb-4">Based on customer reviews this year</p>
+      <div class="row justify-content-center">
+        <div class="col-md-7">
+
+          <p class="mb-1 fw-bold">Vanilla</p>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width:92%;background-color:#5c3d1e;">92%</div>
+          </div>
+
+          <p class="mb-1 fw-bold">Caramel</p>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width:85%;background-color:#8b6347;">85%</div>
+          </div>
+
+          <p class="mb-1 fw-bold">Pistachio</p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-success" style="width:74%;">74%</div>
+          </div>
+
+          <p class="mb-1 fw-bold">Green Melon</p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-info" style="width:68%;">68%</div>
+          </div>
+
+          <p class="mb-1 fw-bold">Earl Grey</p>
+          <div class="progress mb-3">
+            <div class="progress-bar bg-warning text-dark" style="width:61%;">61%</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT + ACCORDION -->
+  <div class="about-banner" id="about">
+    <div class="container">
+      <h2 style="color:white;" class="mb-3">About MONIN</h2>
+      <p class="mx-auto mb-4" style="max-width:600px;">MONIN has been a family business since 1912. We make syrups for coffee shops, bars, and restaurants all over the world.</p>
+
+      <div class="accordion mx-auto" id="aboutAccordion" style="max-width:650px;text-align:left;">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acc1">
+              🌿 Our Sustainability Promise
+            </button>
+          </h2>
+          <div id="acc1" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion">
+            <div class="accordion-body" style="font-size:14px;">
+              We care a lot about the environment. We work with trusted farmers and try to use natural ingredients as much as possible. We also try to reduce waste in our factories.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acc2">
+              🏆 Our Awards
+            </button>
+          </h2>
+          <div id="acc2" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion">
+            <div class="accordion-body" style="font-size:14px;">
+              MONIN has won tons of awards over the years for quality and innovation. We are really proud of our team and what we have achieved since 1912!
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acc3">
+              🌍 Where We Ship
+            </button>
+          </h2>
+          <div id="acc3" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion">
+            <div class="accordion-body" style="font-size:14px;">
+              We ship to over 100 countries around the world. Find your nearest MONIN distributor using our store locator on the website.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NEWS -->
+  <div class="container py-5" id="news">
+    <h2 class="text-center mb-4">Latest News</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://monin1912.com/cdn/shop/files/12-2025-MC-LinkedIn-theme.jpg?v=1765376745&width=600" class="card-img-top" style="height:180px;object-fit:cover;" alt="MONIN Cup" />
+          <div class="card-body">
+            <span class="badge bg-danger mb-2">Events</span>
+            <h6 class="card-title">MONIN Cup 2026 is coming to APAC!</h6>
+            <p class="card-text" style="font-size:13px;color:#777;">The biggest barista competition in the region is back. Register now before spots run out!</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="#" class="btn btn-outline-monin btn-sm">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://monin1912.com/cdn/shop/articles/1726138934CSOONPBPAGEIMAGE_2528cbe6-510a-4da0-9e33-c455931fa563.jpg?v=1762326516&width=600" class="card-img-top" style="height:180px;object-fit:cover;" alt="Lemonade" />
+          <div class="card-body">
+            <span class="badge bg-success mb-2">Tips</span>
+            <h6 class="card-title">How to make the perfect lemonade with MONIN</h6>
+            <p class="card-text" style="font-size:13px;color:#777;">A simple recipe guide for beginners. You only need 3 ingredients!</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="#" class="btn btn-outline-monin btn-sm">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="https://monin1912.com/cdn/shop/articles/1713249797CSOONPBPAGEIMAGE_9ef5be7b-3bee-43b8-8e6e-1b666ed32262.jpg?v=1741770487&width=600" class="card-img-top" style="height:180px;object-fit:cover;" alt="Low ABV" />
+          <div class="card-body">
+            <span class="badge bg-info text-dark mb-2">Trends</span>
+            <h6 class="card-title">Low-alcohol drinks are trending — here's why</h6>
+            <p class="card-text" style="font-size:13px;color:#777;">More and more people are switching to low-ABV drinks and MONIN has the perfect syrups for it.</p>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="#" class="btn btn-outline-monin btn-sm">Read More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CONTACT FORM -->
+  <div class="section-bg py-5" id="contact">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-7">
+          <h2 class="text-center mb-1">Contact Us</h2>
+          <p class="text-center text-muted mb-4">Fill out this form and we'll get back to you soon!</p>
+
+          <div class="card shadow-sm">
+            <div class="card-body p-4">
+              <div class="mb-3">
+                <label class="form-label fw-bold">Your Name</label>
+                <input type="text" class="form-control" placeholder="e.g. John Smith" />
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-bold">Email Address</label>
+                <input type="email" class="form-control" placeholder="john@email.com" />
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-bold">What are you asking about?</label>
+                <select class="form-select">
+                  <option value="">-- Pick one --</option>
+                  <option>Product info</option>
+                  <option>Where to buy</option>
+                  <option>Wholesale orders</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-bold">Your Message</label>
+                <textarea class="form-control" rows="4" placeholder="Type your message here..."></textarea>
+              </div>
+              <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="newsletter" />
+                <label class="form-check-label" for="newsletter">Subscribe me to the MONIN newsletter 📧</label>
+              </div>
+              <div class="d-grid">
+                <button class="btn btn-monin btn-lg" onclick="handleSubmit()">Send Message</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="successMsg" class="alert alert-success mt-3 d-none" role="alert">
+            ✅ Thanks! We got your message and will reply soon.
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-4 mb-2">
+          <strong style="color:white;">🍹 MONIN</strong> &nbsp;— Since 1912
+        </div>
+        <div class="col-md-4 text-center mb-2">
+          <a href="#">FAQ</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="col-md-4 text-end mb-2">
+          <a href="#" class="me-2"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="me-2"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <hr style="border-color:#555;" />
+      <p class="text-center mb-0">© 2026 MONIN. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function handleSubmit() {
+      document.getElementById('successMsg').classList.remove('d-none');
+    }
+  </script>
+</body>
+</html>
